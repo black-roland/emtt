@@ -175,6 +175,10 @@ emtt syslog --parse-mode markdown --template '📩 *{{ from }}*\n{{ text }}'
 - **Готовые сборки и приоритетная поддержка** доступны для подписчиков [Boosty](https://boosty.to/mansmarthome/posts/ca2ddb88-d808-419b-8faf-5d5619f66b95).
 - **Вопросы и обсуждения:** присоединяйтесь к [Telegram-чату](https://t.me/+BBhPhVEURE1iZTZi).
 
+## Благодарности
+
+- [pir4ahna](https://github.com/black-roland/emtt/commits?author=pir4ahna) — поддержка нескольких Telegram chat ID.
+
 ## Товарные знаки
 
 Meshtastic® is a registered trademark of Meshtastic LLC. Meshtastic software components are released under various licenses, see [GitHub](https://github.com/meshtastic) for details. No warranty is provided — use at your own risk.
